@@ -6,10 +6,12 @@
   "scripts": {
     "dev": "node server.mjs",
     "test": "playwright test",
+    "test:a11y": "playwright test tests/accessibility.spec.ts",
     "test:ui": "playwright test tests/user-flow.spec.ts",
     "report": "playwright show-report"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
     "@playwright/test": "^1.55.0"
   }
 }
