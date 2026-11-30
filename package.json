@@ -1,0 +1,15 @@
+{
+  "name": "digital-accessibility-quality-engineering",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Laboratório local de acessibilidade digital: Pix fictício, WCAG, Playwright, axe-core e testes manuais com NVDA.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "playwright test",
+    "test:ui": "playwright test tests/user-flow.spec.ts",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}
